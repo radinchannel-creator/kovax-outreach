@@ -1,11 +1,10 @@
 name: Kovax Outreach
 
 on:
-  schedule:
-    # Monday 9am AEST (UTC+10) = Sunday 23:00 UTC — full pipeline with fresh scrape
-    - cron: '0 23 * * 0'
-    # Tue–Sun 9am AEST = Mon–Sat 23:00 UTC — send only, reuse existing leads
-    - cron: '0 23 * * 1-6'
+  # Schedule paused 2026-11-30 — outreach stopped. To resume, restore:
+  # schedule:
+  #   - cron: '0 23 * * 0'    # Monday 9am AEST — full pipeline with fresh scrape
+  #   - cron: '0 23 * * 1-6'  # Tue–Sun 9am AEST — send only
   workflow_dispatch:
     inputs:
       force:
