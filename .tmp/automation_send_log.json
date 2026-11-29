@@ -2530,5 +2530,11 @@
     "trade": "bakery",
     "sent_at": "2026-11-27T17:00:48.011910+11:00",
     "followup_sent_at": null
+  },
+  "just.tile.it@hotmail.com": {
+    "name": "Just Tile It",
+    "trade": "tiler",
+    "sent_at": "2026-11-29T15:28:30.168652+11:00",
+    "followup_sent_at": null
   }
 }
